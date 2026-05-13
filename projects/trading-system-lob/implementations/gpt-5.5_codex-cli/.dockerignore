@@ -1,0 +1,8 @@
+.git
+.codex
+.cache
+backend/.gitkeep
+frontend/.gitkeep
+**/node_modules
+**/dist
+**/__pycache__

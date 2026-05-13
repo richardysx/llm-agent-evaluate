@@ -1,0 +1,11 @@
+# Build artifacts
+**/node_modules/
+**/dist/
+**/.DS_Store
+
+# Go build output
+**/out/
+
+# IDE
+.idea/
+.vscode/
